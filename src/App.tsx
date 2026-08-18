@@ -7,6 +7,7 @@ import { InteractiveObrolanCard } from './components/InteractiveObrolanCard';
 import { TableOfContents } from './components/TableOfContents';
 import { AuthorSection } from './components/AuthorSection';
 import { BonusSection } from './components/BonusSection';
+import { EmotionalReflection } from './components/EmotionalReflection';
 import { Testimonials } from './components/Testimonials';
 import { PricingCheckout } from './components/PricingCheckout';
 import { FAQ } from './components/FAQ';
@@ -78,13 +79,16 @@ export function App() {
         {/* 7. Bonus Eksklusif Peluncuran */}
         <BonusSection onScrollToCheckout={scrollToCheckout} />
 
-        {/* 8. Cerita & Testimoni Pembaca */}
+        {/* 8. Refleksi Emosional - Pesan Cinta untuk Ayah */}
+        <EmotionalReflection onScrollToCheckout={scrollToCheckout} />
+
+        {/* 9. Cerita & Testimoni Pembaca */}
         <Testimonials />
 
-        {/* 9. Formulir Pemesanan & Checkout */}
+        {/* 10. Formulir Pemesanan & Checkout */}
         <PricingCheckout onSuccessOrder={handleOrderSuccess} />
 
-        {/* 10. Tanya Jawab (FAQ) */}
+        {/* 11. Tanya Jawab (FAQ) */}
         <FAQ />
       </main>
 

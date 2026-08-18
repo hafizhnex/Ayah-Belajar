@@ -55,25 +55,38 @@ export const Hero: React.FC<HeroProps> = ({ onOpenSample, onScrollToCheckout }) 
           {/* Left Column: Emotional Copy & CTAs */}
           <div className="lg:col-span-7 text-center lg:text-left space-y-6">
             
-            <h1 className="font-heading font-black text-3xl sm:text-4xl md:text-5xl lg:text-[46px] text-[#1E3B29] leading-[1.18] tracking-tight">
-              Ayah, Kapan Terakhir Kali Kita Ngobrol Dari Hati ke Hati Bersama Si Kecil?
+            {/* Super Title / Tag */}
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E7EFE9] border border-[#264634]/20 text-[#264634] text-xs sm:text-sm font-bold uppercase tracking-wider shadow-xs">
+              <Sparkles className="w-4 h-4 text-[#D97706]" />
+              <span>E-Book Digital & E-PDF Siap Cetak</span>
+            </div>
+
+            <h1 className="font-heading font-black text-3xl sm:text-4xl md:text-5xl lg:text-[48px] text-[#1E3B29] leading-[1.15] tracking-tight uppercase">
+              OBROLAN AYAH DAN ANAK
             </h1>
 
-            <p className="text-base sm:text-lg text-[#554F45] leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              <strong className="text-[#264634] font-semibold">33+ Obrolan Ringan, Mendalam, & Penuh Makna</strong> untuk menemani Ayah menumbuhkan <span className="underline decoration-[#D97706] decoration-2 underline-offset-4 font-semibold text-[#2C2B29]">tauhid, adab sunnah, dan cinta keluarga</span> sejak dini. Tanpa terkesan menggurui, tanpa ceramah yang membosankan.
-            </p>
+            <h2 className="font-heading font-extrabold text-xl sm:text-2xl text-[#8A5D3B] leading-snug">
+              Suatu Hari Nanti, Anak Akan Berhenti Bercerita...
+            </h2>
 
-            {/* Quote Snippet from eBook */}
-            <div className="relative bg-[#F4EFE3] border-l-4 border-[#264634] p-4 rounded-r-xl text-left max-w-xl mx-auto lg:mx-0 shadow-xs">
-              <p className="font-serif-quote italic text-sm sm:text-base text-[#3A352C] leading-snug">
-                “Obrolan kecil hari ini bersama anak, bisa menjadi kenangan indah dan bekal hidup sepanjang hayat.”
+            {/* Emotional Narrative Flow */}
+            <div className="space-y-2.5 text-base sm:text-lg text-[#554F45] leading-relaxed max-w-2xl mx-auto lg:mx-0 font-normal">
+              <p>Hari ini mungkin mereka masih suka memanggil Ayah.</p>
+              <p>Masih ingin duduk di samping Ayah.</p>
+              <p>Masih ingin menceritakan hal-hal kecil yang terjadi sepanjang hari.</p>
+              <p className="font-semibold text-[#1E3B29]">Tapi waktu berjalan sangat cepat.</p>
+              <p>Tanpa terasa, mereka akan tumbuh.</p>
+              <p>Dan bisa jadi, suatu hari nanti, mereka lebih sering bercerita kepada teman-temannya daripada kepada Ayahnya.</p>
+            </div>
+
+            {/* Reflection Callout */}
+            <div className="relative bg-[#F4EFE3] border-l-4 border-[#264634] p-4 sm:p-5 rounded-r-2xl text-left max-w-xl mx-auto lg:mx-0 shadow-xs">
+              <p className="text-xs uppercase tracking-wider font-bold text-[#8A5D3B] mb-1">
+                Pertanyaannya...
               </p>
-              <div className="mt-2 flex items-center justify-between text-xs text-[#6B614E] font-medium">
-                <span>— Elhafizh Rahmadhan Nasution</span>
-                <span className="flex items-center gap-1 text-[#264634] font-semibold">
-                  <Heart className="w-3.5 h-3.5 fill-[#264634]" /> Ayah yang Sedang Belajar
-                </span>
-              </div>
+              <p className="font-heading font-black text-base sm:text-xl text-[#1E3B29] leading-snug">
+                Sudahkah kita membangun kedekatan itu sejak sekarang?
+              </p>
             </div>
 
             {/* Pricing Box & Urgency */}
@@ -102,7 +115,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenSample, onScrollToCheckout }) 
                 <div className="bg-[#F8F5EC] px-3.5 py-2 rounded-xl border border-[#E0D5BA] text-center">
                   <div className="text-[10px] font-bold text-[#8A5D3B] uppercase tracking-wider flex items-center justify-center gap-1">
                     <Clock className="w-3 h-3 text-[#D97706]" />
-                    <span>Sisa Promo Launch:</span>
+                    <span>Promo Terbatas:</span>
                   </div>
                   <div className="flex items-center justify-center gap-1 font-mono font-bold text-sm text-[#264634] mt-0.5">
                     <span className="bg-[#FFFDF9] px-1.5 py-0.5 rounded shadow-xs border border-[#E0D5BA]">
@@ -128,7 +141,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenSample, onScrollToCheckout }) 
                   className="w-full py-3.5 sm:py-4 px-6 rounded-xl bg-[#264634] hover:bg-[#1C3627] text-white font-heading font-extrabold text-base sm:text-lg shadow-lg hover:shadow-xl hover:shadow-[#264634]/20 transition-all flex items-center justify-center gap-3 cursor-pointer group active:scale-[0.99]"
                 >
                   <Download className="w-5 h-5 text-[#D97706] group-hover:translate-y-0.5 transition-transform" />
-                  <span>Ambil Promo Spesial Rp 49.000 Sekarang</span>
+                  <span>Dapatkan Ebook + Bonus Siap Cetak (Rp 49.000)</span>
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
 
@@ -151,11 +164,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenSample, onScrollToCheckout }) 
                 </div>
                 <div className="flex items-center justify-center gap-1">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#264634] shrink-0" />
-                  <span>3 Bonus Gratis</span>
+                  <span>Bonus Siap Cetak</span>
                 </div>
                 <div className="flex items-center justify-center gap-1">
                   <ShieldCheck className="w-3.5 h-3.5 text-[#264634] shrink-0" />
-                  <span>Garansi Kepuasan</span>
+                  <span>Akses Selamanya</span>
                 </div>
               </div>
             </div>

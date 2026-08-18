@@ -1,6 +1,6 @@
 {
-  "name": "Obrolan Ayah dan Anak - Sales Page",
-  "description": "Halaman penjualan resmi eBook Obrolan Ayah dan Anak karya Elhafizh Rahmadhan Nasution - Panduan percakapan hangat untuk menumbuhkan iman, adab, dan ikatan batin keluarga.",
+  "name": "33+ Obrolan Ayah dan Anak",
+  "description": "Halaman penjualan resmi eBook 33+ Obrolan Ayah dan Anak karya Elhafizh Rahmadhan Nasution - Panduan 33+ pertanyaan sederhana untuk membangun kedekatan, tauhid, cinta Rasul, adab, dan empati bersama anak.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

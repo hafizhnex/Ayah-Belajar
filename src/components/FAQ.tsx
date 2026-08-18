@@ -70,7 +70,7 @@ export const FAQ: React.FC = () => {
             Masih ada pertanyaan yang belum terjawab? Admin kami siap membantu Anda dengan ramah.
           </p>
           <a
-            href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20tanya-tanya%20seputar%20eBook%20Obrolan%20Ayah%20dan%20Anak"
+            href="https://wa.me/6282174530840?text=Halo%20Admin,%20saya%20mau%20tanya-tanya%20seputar%20eBook%20Obrolan%20Ayah%20dan%20Anak"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#264634] hover:text-[#182F22] underline underline-offset-4"

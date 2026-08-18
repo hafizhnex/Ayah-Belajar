@@ -12,19 +12,15 @@ export const AuthorSection: React.FC = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#264634] text-white text-xs font-bold uppercase tracking-wider mb-3">
             <Heart className="w-3.5 h-3.5 fill-[#D97706] text-[#D97706]" />
-            <span>Mengenal Sang Penulis</span>
+            <span>Mengenal Penulis</span>
           </div>
 
           <h2 className="font-heading font-black text-2xl sm:text-3xl md:text-4xl text-[#1E3B29] tracking-tight">
-            Dari Hati Seorang Ayah yang Sedang Belajar
+            Ebook Ini Dibuat Oleh Ayah yang Sedang Belajar
           </h2>
-          
-          <p className="mt-3 text-sm text-[#615B50]">
-            Buku ini bukan dibuat oleh pakar yang menggurui, melainkan oleh seorang ayah yang terus berjuang menghadirkan cinta terbaik untuk keluarganya.
-          </p>
         </div>
 
         {/* Author Presentation Card */}
@@ -35,24 +31,21 @@ export const AuthorSection: React.FC = () => {
             {/* Left: Author Visual & Social Links */}
             <div className="lg:col-span-5 text-center flex flex-col items-center">
               
-              {/* Illustration Avatar Frame */}
+              {/* Profile Photo Frame */}
               <div className="relative mb-5">
                 <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-full bg-gradient-to-b from-[#264634] to-[#182C20] p-1.5 shadow-xl">
-                  <div className="w-full h-full rounded-full bg-[#EAE2D0] flex flex-col items-center justify-center p-4 border-2 border-[#D5C9AE] overflow-hidden relative">
-                    <div className="w-20 h-20 rounded-full bg-[#264634] text-white flex items-center justify-center mb-2 shadow-inner">
-                      <Quote className="w-10 h-10 text-[#F5EFEB]/90" />
-                    </div>
-                    <span className="font-heading font-black text-sm text-[#264634] text-center leading-tight">
-                      Elhafizh R. Nasution
-                    </span>
-                    <span className="text-[10px] text-[#6B5F48] mt-0.5">
-                      Ayah & Penulis
-                    </span>
+                  <div className="w-full h-full rounded-full bg-[#EAE2D0] overflow-hidden border-2 border-[#D5C9AE] relative">
+                    <img
+                      src={AUTHOR_BIO.avatarUrl}
+                      alt={AUTHOR_BIO.name}
+                      referrerPolicy="no-referrer"
+                      className="w-full h-full object-cover object-center"
+                    />
                   </div>
                 </div>
 
                 {/* Badge attached to avatar */}
-                <div className="absolute -bottom-2 bg-[#D97706] text-white text-[11px] font-extrabold px-3 py-1 rounded-full shadow border border-white">
+                <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap bg-[#D97706] text-white text-[11px] font-extrabold px-3 py-1 rounded-full shadow border border-white">
                   Seorang Ayah yang Sedang Belajar
                 </div>
               </div>
@@ -62,7 +55,7 @@ export const AuthorSection: React.FC = () => {
               </h3>
               
               <p className="text-xs text-[#7A7160] mt-1 mb-5">
-                Penulis Seri eBook <span className="font-semibold text-[#264634]">"Obrolan Ayah dan Anak"</span>
+                Penulis eBook <span className="font-semibold text-[#264634]">"33+ Obrolan Ayah dan Anak"</span>
               </p>
 
               {/* Social Channels */}
@@ -116,35 +109,55 @@ export const AuthorSection: React.FC = () => {
             </div>
 
             {/* Right: Author Letter / Sincere Note */}
-            <div className="lg:col-span-7 space-y-4 text-sm text-[#4A443A] leading-relaxed">
+            <div className="lg:col-span-7 space-y-4 text-sm sm:text-base text-[#4A443A] leading-relaxed">
               
-              <div className="bg-[#F6F1E3] p-4 sm:p-5 rounded-2xl border-l-4 border-[#264634] mb-4">
-                <p className="font-serif-quote italic text-base sm:text-lg text-[#1E3B29] font-medium leading-snug">
-                  “{AUTHOR_BIO.quote}”
+              {/* Honest Confession */}
+              <div className="space-y-1.5 text-base sm:text-lg text-[#332E27]">
+                <p className="font-medium">Saya bukan ustadz.</p>
+                <p className="font-medium">Saya bukan psikolog.</p>
+                <p className="font-medium">Saya bukan ahli parenting.</p>
+                <p className="font-bold text-[#1E3B29] pt-1">
+                  Saya hanya seorang ayah yang sedang belajar mendekatkan hati dengan anak.
                 </p>
               </div>
 
-              <p className="font-bold text-[#1E3B29] text-base">
-                Bismillah... Halo Ayah dan Bunda yang hebat.
+              {/* Transition to book creation */}
+              <div className="pt-3 border-t border-[#EBE3D0]">
+                <p className="text-sm font-semibold text-[#8A5D3B]">Karena itulah saya menyusun:</p>
+                <h3 className="font-heading font-black text-xl sm:text-2xl text-[#1E3B29] mt-1 flex items-center gap-2">
+                  <span>📖 Obrolan Ayah dan Anak</span>
+                </h3>
+              </div>
+
+              <p className="text-xs sm:text-sm text-[#5C554B]">
+                Berisi 33+ pertanyaan sederhana yang membantu Ayah mengajak anak berbicara tentang:
               </p>
 
-              <p>
-                Saya bukan ustadz. Bukan psikolog. Bukan ahli parenting. Saya juga bukan orang yang merasa sudah berhasil menjadi ayah terbaik. <strong>Saya hanyalah seorang ayah yang sedang belajar.</strong>
-              </p>
+              {/* 5 Core Checklist Topics */}
+              <div className="bg-[#FAF7EE] p-4 sm:p-5 rounded-2xl border border-[#E5DAC0] space-y-2.5">
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#1E3B29]">
+                  <span className="text-[#15803D] text-base">✅</span>
+                  <span>Mengenal Allah dan ciptaan-Nya</span>
+                </div>
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#1E3B29]">
+                  <span className="text-[#15803D] text-base">✅</span>
+                  <span>Cinta Rasulullah dan keluarga</span>
+                </div>
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#1E3B29]">
+                  <span className="text-[#15803D] text-base">✅</span>
+                  <span>Adab harian</span>
+                </div>
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#1E3B29]">
+                  <span className="text-[#15803D] text-base">✅</span>
+                  <span>Perasaan dan kehidupan sehari-hari</span>
+                </div>
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#1E3B29]">
+                  <span className="text-[#15803D] text-base">✅</span>
+                  <span>Rasa syukur, empati, dan kejujuran</span>
+                </div>
+              </div>
 
-              <p>
-                Belajar memahami anak. Belajar mendengarkan lebih banyak daripada berbicara. Belajar menerima bahwa ternyata menjadi orang tua tidak datang dengan buku petunjuk yang lengkap.
-              </p>
-
-              <p>
-                Seri eBook ini lahir dari perjalanan belajar tersebut. Kadang saya menemukan bahwa anak-anak sering mengajukan pertanyaan sederhana yang ternyata tidak mudah dijawab. Pertanyaan tentang langit, hewan, hujan, rasa takut, rasa sedih, rasa marah, hingga hal-hal yang sering kita anggap biasa sehari-hari.
-              </p>
-
-              <p className="bg-[#FAF7EE] p-4 rounded-xl border border-[#EBE3D0] italic text-[#3B5B43]">
-                “eBook ini tidak dibuat untuk menggurui anak atau orang tua. Saya berharap buku ini menjadi teman ngobrol—jembatan kecil yang membantu ayah, ibu, dan anak memiliki lebih banyak percakapan bermakna di rumah.”
-              </p>
-
-              <div className="pt-4 border-t border-[#EAE2CD] flex items-center justify-between text-xs text-[#7A7160]">
+              <div className="pt-2 flex items-center justify-between text-xs text-[#7A7160]">
                 <span>Jazakumullahu khairan katsiran.</span>
                 <span className="font-bold text-[#264634]">— Salam hangat sekeluarga</span>
               </div>

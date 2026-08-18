@@ -65,10 +65,26 @@ export const Footer: React.FC = () => {
             </p>
             <div className="flex flex-col gap-1.5 pt-1 text-[#D4E6DC]">
               <a
+                href={EBOOK_META.checkoutUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white flex items-center gap-2 font-semibold text-[#FBBF24]"
+              >
+                <span>🛒 Checkout via Lynk.id</span>
+              </a>
+              <a
+                href={`https://wa.me/${EBOOK_META.whatsappAdmin}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white flex items-center gap-2 text-[#4ADE80]"
+              >
+                <span>💬 WhatsApp Admin: 0821-7453-0840</span>
+              </a>
+              <a
                 href={EBOOK_META.socialMedia.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-white flex items-center gap-2"
+                className="hover:text-white flex items-center gap-2 mt-1"
               >
                 <Instagram className="w-3.5 h-3.5 text-[#D97706]" />
                 <span>Instagram: {EBOOK_META.socialMedia.instagram}</span>

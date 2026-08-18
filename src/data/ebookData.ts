@@ -1,16 +1,16 @@
 import { EbookSeries, BonusItem, TestimonialItem, PricingPlan } from '../types';
 
 export const EBOOK_META = {
-  title: 'Obrolan Ayah dan Anak',
-  tagline: 'Obrolan sederhana, Makna sepanjang hayat',
-  subtitle: 'Percakapan ringan dari hati ke hati, untuk menumbuhkan iman, adab, dan kasih sayang.',
-  closingQuote: 'Menjadi ayah yang hadir, mendengar, dan menuntun menuju ridha Allah.',
+  title: '33+ Obrolan Ayah dan Anak',
+  tagline: 'Suatu Hari Nanti, Anak Akan Berhenti Bercerita...',
+  subtitle: '33+ pertanyaan sederhana untuk membangun kedekatan hati, menumbuhkan iman, cinta Rasul, adab harian, dan empati bersama anak.',
+  closingQuote: 'Kedekatan tidak dibangun dalam satu momen besar, tetapi dalam obrolan-obrolan kecil yang dilakukan berulang kali.',
   author: 'Elhafizh Rahmadhan Nasution',
   authorRole: 'Seorang Ayah yang Sedang Belajar',
   coverImageUrl: 'https://www.image2url.com/r2/default/images/1786979757087-23aa2817-bf7e-4ffc-af7a-d25015808655.png',
   isbn: '978-623-1234-56-7',
-  totalPages: '80+ Halaman Full Color',
-  format: 'E-Book Digital (PDF Interaktif & High Resolution Printable)',
+  totalPages: '33+ Obrolan Lengkap Full Color',
+  format: 'E-Book Digital & E-PDF Siap Cetak',
   socialMedia: {
     instagram: '@elhafizhnasution',
     tiktok: '@elhafizhnasution',
@@ -19,7 +19,9 @@ export const EBOOK_META = {
     tiktokUrl: 'https://tiktok.com/@elhafizhnasution',
     facebookUrl: 'https://facebook.com/elhafizh.nasution',
   },
-  whatsappAdmin: '6281234567890', // Formats direct chat
+  whatsappAdmin: '6282174530840', // Formats direct chat
+  whatsappUrl: 'https://wa.me/6282174530840',
+  checkoutUrl: 'http://lynk.id/banghafiz/7ez38zgpnpmm/checkout',
 };
 
 export const EBOOK_SERIES_DATA: EbookSeries[] = [
@@ -391,6 +393,7 @@ export const EBOOK_SERIES_DATA: EbookSeries[] = [
 export const AUTHOR_BIO = {
   name: 'Elhafizh Rahmadhan Nasution',
   title: 'Penulis & Penggagas Obrolan Ayah dan Anak',
+  avatarUrl: 'https://www.image2url.com/r2/default/images/1787066106658-aaa671d0-90fd-49f2-bf48-e31a6474a03c.png',
   quote: 'Mendidik anak bukan tentang siapa yang paling banyak tahu, melainkan siapa yang paling mau terus belajar.',
   paragraphs: [
     'Bismillah... Halo Ayah dan Bunda yang hebat. Perkenalkan, saya Elhafizh Rahmadhan Nasution.',
@@ -402,34 +405,54 @@ export const AUTHOR_BIO = {
   ]
 };
 
+export const CORE_PILLARS = [
+  {
+    id: 'allah-ciptaan',
+    title: 'Mengenal Allah dan Ciptaan-Nya',
+    subtitle: 'Tafakkur alam & menumbuhkan tauhid sejak dini lewat hal-hal di sekeliling anak',
+    icon: 'Moon',
+    color: '#264634',
+  },
+  {
+    id: 'cinta-rasul',
+    title: 'Cinta Rasulullah dan Keluarga',
+    subtitle: 'Meneladani kasih sayang Nabi, berbakti kepada orang tua, dan kehangatan saudara',
+    icon: 'Heart',
+    color: '#8A5D3B',
+  },
+  {
+    id: 'adab-harian',
+    title: 'Adab Harian',
+    subtitle: 'Membiasakan sunnah makan tangan kanan, bertutur kata santun, dan adab keseharian',
+    icon: 'Sparkles',
+    color: '#15803D',
+  },
+  {
+    id: 'perasaan-kehidupan',
+    title: 'Perasaan dan Kehidupan Sehari-hari',
+    subtitle: 'Membantu anak mengenali emosi sedih, takut, marah, dan bercerita tanpa rasa terhakimi',
+    icon: 'Smile',
+    color: '#D97706',
+  },
+  {
+    id: 'syukur-empati',
+    title: 'Rasa Syukur, Empati, dan Kejujuran',
+    subtitle: 'Menanamkan jiwa pemaaf, peduli sesama, berani jujur saat salah, dan bersyukur atas rezeki',
+    icon: 'ShieldCheck',
+    color: '#2563EB',
+  },
+];
+
 export const BONUSES_DATA: BonusItem[] = [
   {
-    id: 'journal-worksheet',
-    title: 'Printable Lembar Jurnal Obrolan Harian Ayah & Anak',
-    subtitle: 'Dokumentasikan celoteh manis & kenangan berharga anak',
+    id: 'epdf-siap-cetak',
+    title: 'BONUS E-PDF SIAP CETAK',
+    subtitle: 'Panduan Obrolan Harian Bersama Anak di Rumah',
     value: 49000,
     icon: 'BookOpenCheck',
-    badge: 'Bonus Eksklusif #1',
-    description: 'Template jurnal estetik siap cetak untuk mencatat jawaban-jawaban unik, lucu, dan menyentuh dari si kecil setiap malam.'
+    badge: 'Bonus Spesial 🎁',
+    description: 'Bisa langsung dicetak dan digunakan sebagai panduan obrolan harian bersama anak di rumah. Tempel di meja belajar, ruang keluarga, atau jadikan aktivitas sebelum tidur.',
   },
-  {
-    id: 'habit-tracker',
-    title: 'Checklist Adab & Amal Kebaikan Cilik',
-    subtitle: 'Menumbuhkan kebiasaan sunnah dengan rasa gembira',
-    value: 39000,
-    icon: 'Sparkles',
-    badge: 'Bonus Eksklusif #2',
-    description: 'Lembar tracker mingguan interaktif agar anak termotivasi merapikan mainan, makan tangan kanan, dan shalat berjamaah tanpa paksaan.'
-  },
-  {
-    id: 'bedtime-cheatsheet',
-    title: 'Panduan Praktis "5 Menit Bedtime Talk" untuk Ayah Sibuk',
-    subtitle: 'Koneksi maksimal meski waktu Ayah terbatas',
-    value: 45000,
-    icon: 'Clock',
-    badge: 'Bonus Eksklusif #3',
-    description: 'Ringkasan panduan cepat teknik mendengarkan aktif (active listening) dan validasi emosi anak saat Ayah baru pulang larut malam.'
-  }
 ];
 
 export const TESTIMONIALS_DATA: TestimonialItem[] = [
@@ -441,7 +464,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
     childAge: 'Anak usia 6 & 4 tahun',
     rating: 5,
-    story: 'Dulu kalau pulang kerja saya cuma tanya "udah mandi belum?". Rasanya kaku banget. Setelah nyoba pertanyaan nomor 3 tentang siapa yang jaga nafas saat tidur, anak saya yang umur 6 tahun matanya berbinar-binar. Sekarang dia yang tiap malam nagih: "Ayah, malam ini kita ngobrol nomor berapa lagi?"',
+    story: 'Dulu kalau pulang kerja saya cuma tanya "udah mandi belum?". Rasanya kaku banget. Setelah nyoba obrolan tentang siapa yang jaga nafas saat tidur, anak saya yang umur 6 tahun matanya berbinar-binar. Sekarang dia yang tiap malam nagih obrolan berikutnya.',
     quote: 'Momen sebelum tidur yang dulunya sibuk nonton YouTube sekarang jadi sesi paling ditunggu sekeluarga.'
   },
   {
@@ -452,7 +475,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80',
     childAge: 'Anak usia 7 tahun',
     rating: 5,
-    story: 'Suami saya tipe yang pendiam dan jarang banyak kata. Tapi pas saya belikan eBook ini dan kasih ke dia, Masya Allah... waktu dia nanya pertanyaan nomor 13 ke anak kami, anak kami langsung meluk saya sambil nangis terharu. Rasanya berkah banget rumah ini.',
+    story: 'Suami saya tipe yang pendiam dan jarang banyak kata. Tapi pas saya belikan eBook ini dan kasih ke dia, Masya Allah... waktu dia mengajak ngobrol anak kami, anak kami langsung meluk sambil nangis terharu. Rasanya berkah banget rumah ini.',
     quote: 'Buku ini jembatan terbaik buat para suami yang bingung mau mulai ngomong apa ke anak.'
   },
   {
@@ -474,7 +497,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
     childAge: 'Anak usia 8 tahun',
     rating: 5,
-    story: 'Pertanyaan di Seri Adab & Perasaan sangat powerful. Terutama saat bahas "takut dimarahin kalau buat salah". Anak saya jadi berani jujur kalau ada apa-apa di sekolah tanpa takut dihukum.',
+    story: 'Pertanyaan di bagian Adab & Perasaan sangat powerful. Terutama saat bahas rasa takut berbuat salah. Anak saya jadi berani terbuka bercerita apa saja tanpa takut dihakimi.',
     quote: 'Menumbuhkan tauhid dan adab dengan cara paling natural tanpa ceramah membosankan.'
   }
 ];
@@ -482,22 +505,19 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
 export const PRICING_PLANS: PricingPlan[] = [
   {
     id: 'paket-lengkap',
-    name: 'Paket Berkah Ayah Bijak',
-    tagline: 'Pilihan 95% Ayah & Bunda Paling Favorit',
+    name: 'Ebook 33+ Obrolan Ayah dan Anak',
+    tagline: 'Mulai perjalanan sebagai Ayah yang sedang belajar',
     originalPrice: 149000,
     promoPrice: 49000,
     discountPercent: 67,
     isPopular: true,
     features: [
-      'eBook Utama Obrolan Ayah dan Anak (PDF Full Color 80+ Halaman)',
-      'Akses Lengkap 3 Seri Obrolan (Mengenal Allah, Cinta Rasul, Adab & Perasaan)',
-      '33+ Pertanyaan Pemandu Lengkap dengan Insight & Tips Respons Ayah',
-      'Format Universal (Cocok untuk Smartphone, Tablet, Laptop, & Siap Cetak)',
-      'BONUS #1: Printable Jurnal Obrolan Harian Ayah & Anak (Senilai Rp 49.000)',
-      'BONUS #2: Checklist Adab & Amal Kebaikan Harian (Senilai Rp 39.000)',
-      'BONUS #3: Panduan Cepat "5 Menit Bedtime Talk" (Senilai Rp 45.000)',
-      'Akses Selamanya (Lifetime Access) & Gratis Update Edisi Mendatang',
-      'Garansi Kepuasan & Dukungan Tanya Jawab Admin Ramah'
+      '📖 Ebook "33+ Obrolan Ayah dan Anak" (Full Color Digital)',
+      '🎁 BONUS E-PDF SIAP CETAK (Bisa Ditempel di Meja Belajar & Ruang Keluarga)',
+      '✅ 33+ Pertanyaan Sederhana Penuh Makna',
+      '✅ Pembahasan 5 Topik Inti (Tauhid, Cinta Rasul, Adab, Emosi, Syukur & Empati)',
+      '✅ Format Universal (HP, Tablet, Laptop, & Siap Cetak Kapan Saja)',
+      '✅ Akses Instan Selamanya (Lifetime Access)'
     ]
   }
 ];
