@@ -42,19 +42,6 @@ export const PricingCheckout: React.FC<PricingCheckoutProps> = ({ onSuccessOrder
   };
 
   const handleLynkClick = () => {
-    triggerConfetti();
-    if (onSuccessOrder) {
-      onSuccessOrder({
-        fullName: formData.fullName || 'Pembeli Lynk.id',
-        whatsapp: formData.whatsapp || '-',
-        email: '',
-        childName: formData.childName || '',
-        childAge: '',
-        planId: plan.id,
-        paymentMethod: 'lynk_id',
-        notes: '',
-      });
-    }
     window.open(EBOOK_META.checkoutUrl, '_blank');
   };
 
@@ -68,34 +55,16 @@ export const PricingCheckout: React.FC<PricingCheckoutProps> = ({ onSuccessOrder
 
     if (Object.keys(errors).length > 0) return;
 
-    triggerConfetti();
-
     const textMsg = `*Halo Admin / Kak Elhafizh Nasution!* %0A%0ASaya ingin memesan eBook *33+ Obrolan Ayah dan Anak* (Rp 49.000):%0A%0A*Data Pemesan:*%0A- Nama: ${encodeURIComponent(
       formData.fullName
     )}${formData.whatsapp ? `%0A- No. WhatsApp: ${encodeURIComponent(formData.whatsapp)}` : ''}${
       formData.childName ? `%0A- Nama Anak: ${encodeURIComponent(formData.childName)}` : ''
     }%0A- Paket: Ebook 33+ Obrolan Ayah dan Anak + Bonus E-PDF Siap Cetak%0A- Harga Promo: Rp 49.000%0A%0AMohon bantuan info nomor rekening pembayaran dan pengiriman file eBook-nya ya. Terima kasih! 🙏`;
 
-    if (onSuccessOrder) {
-      onSuccessOrder({
-        fullName: formData.fullName,
-        whatsapp: formData.whatsapp || '-',
-        email: '',
-        childName: formData.childName || '',
-        childAge: '',
-        planId: plan.id,
-        paymentMethod: 'whatsapp_manual',
-        notes: '',
-      });
-    }
-
-    setTimeout(() => {
-      window.open(`https://wa.me/${EBOOK_META.whatsappAdmin}?text=${textMsg}`, '_blank');
-    }, 400);
+    window.open(`https://wa.me/${EBOOK_META.whatsappAdmin}?text=${textMsg}`, '_blank');
   };
 
   const handleDirectWhatsApp = () => {
-    triggerConfetti();
     const defaultMsg = `Halo Admin, saya mau pesan Ebook 33+ Obrolan Ayah dan Anak (Rp 49.000). Mohon info rekening/pembayarannya ya.`;
     window.open(`https://wa.me/${EBOOK_META.whatsappAdmin}?text=${encodeURIComponent(defaultMsg)}`, '_blank');
   };

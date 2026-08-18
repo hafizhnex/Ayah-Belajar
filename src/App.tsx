@@ -13,13 +13,10 @@ import { PricingCheckout } from './components/PricingCheckout';
 import { FAQ } from './components/FAQ';
 import { Footer } from './components/Footer';
 import { SampleReaderModal } from './components/SampleReaderModal';
-import { SuccessDownloadModal } from './components/SuccessDownloadModal';
 import { StickyBottomCTA } from './components/StickyBottomCTA';
-import { OrderData } from './types';
 
 export function App() {
   const [isSampleModalOpen, setIsSampleModalOpen] = useState(false);
-  const [successOrder, setSuccessOrder] = useState<OrderData | null>(null);
 
   const scrollToCheckout = () => {
     const el = document.getElementById('checkout');
@@ -34,14 +31,6 @@ export function App() {
 
   const handleCloseSample = () => {
     setIsSampleModalOpen(false);
-  };
-
-  const handleOrderSuccess = (order: OrderData) => {
-    setSuccessOrder(order);
-  };
-
-  const handleCloseSuccess = () => {
-    setSuccessOrder(null);
   };
 
   return (
@@ -86,7 +75,7 @@ export function App() {
         <Testimonials />
 
         {/* 10. Formulir Pemesanan & Checkout */}
-        <PricingCheckout onSuccessOrder={handleOrderSuccess} />
+        <PricingCheckout />
 
         {/* 11. Tanya Jawab (FAQ) */}
         <FAQ />
@@ -106,12 +95,6 @@ export function App() {
         isOpen={isSampleModalOpen}
         onClose={handleCloseSample}
         onScrollToCheckout={scrollToCheckout}
-      />
-
-      {/* Modal: Konfirmasi & Download Sukses */}
-      <SuccessDownloadModal
-        order={successOrder}
-        onClose={handleCloseSuccess}
       />
 
     </div>
