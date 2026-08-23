@@ -58,7 +58,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenSample, onScrollToCheckout }) 
             {/* Super Title / Tag */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E7EFE9] border border-[#264634]/20 text-[#264634] text-xs sm:text-sm font-bold uppercase tracking-wider shadow-xs">
               <Sparkles className="w-4 h-4 text-[#D97706]" />
-              <span>E-Book Digital & E-PDF Siap Cetak</span>
+              <span>E-Book Digital Full Color</span>
             </div>
 
             <h1 className="font-heading font-black text-3xl sm:text-4xl md:text-5xl lg:text-[48px] text-[#1E3B29] leading-[1.15] tracking-tight uppercase">
@@ -141,7 +141,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenSample, onScrollToCheckout }) 
                   className="w-full py-3.5 sm:py-4 px-6 rounded-xl bg-[#264634] hover:bg-[#1C3627] text-white font-heading font-extrabold text-base sm:text-lg shadow-lg hover:shadow-xl hover:shadow-[#264634]/20 transition-all flex items-center justify-center gap-3 cursor-pointer group active:scale-[0.99]"
                 >
                   <Download className="w-5 h-5 text-[#D97706] group-hover:translate-y-0.5 transition-transform" />
-                  <span>Dapatkan Ebook + Bonus Siap Cetak (Rp 49.000)</span>
+                  <span>Dapatkan Ebook Sekarang (Rp 49.000)</span>
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
 
@@ -164,7 +164,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenSample, onScrollToCheckout }) 
                 </div>
                 <div className="flex items-center justify-center gap-1">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#264634] shrink-0" />
-                  <span>Bonus Siap Cetak</span>
+                  <span>PDF Full Color</span>
                 </div>
                 <div className="flex items-center justify-center gap-1">
                   <ShieldCheck className="w-3.5 h-3.5 text-[#264634] shrink-0" />

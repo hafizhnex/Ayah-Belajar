@@ -26,7 +26,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSample, onScrollToCheckout
           <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-[#D97706] text-white font-bold text-[11px] uppercase tracking-wider animate-pulse">
             Promo Terbatas
           </span>
-          <span>Diskon 67% Peluncuran Perdana + 3 Bonus Eksklusif Siap Cetak</span>
+          <span>Diskon 67% Peluncuran Perdana — Ebook 33+ Obrolan Ayah dan Anak</span>
           <button
             onClick={onScrollToCheckout}
             className="underline underline-offset-2 hover:text-white font-bold transition-colors cursor-pointer ml-1"

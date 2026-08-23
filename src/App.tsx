@@ -6,7 +6,6 @@ import { BookHighlights } from './components/BookHighlights';
 import { InteractiveObrolanCard } from './components/InteractiveObrolanCard';
 import { TableOfContents } from './components/TableOfContents';
 import { AuthorSection } from './components/AuthorSection';
-import { BonusSection } from './components/BonusSection';
 import { EmotionalReflection } from './components/EmotionalReflection';
 import { Testimonials } from './components/Testimonials';
 import { PricingCheckout } from './components/PricingCheckout';
@@ -65,19 +64,16 @@ export function App() {
         {/* 6. Mengenal Penulis (Elhafizh Rahmadhan Nasution) */}
         <AuthorSection />
 
-        {/* 7. Bonus Eksklusif Peluncuran */}
-        <BonusSection onScrollToCheckout={scrollToCheckout} />
-
-        {/* 8. Refleksi Emosional - Pesan Cinta untuk Ayah */}
+        {/* 7. Refleksi Emosional - Pesan Cinta untuk Ayah */}
         <EmotionalReflection onScrollToCheckout={scrollToCheckout} />
 
-        {/* 9. Cerita & Testimoni Pembaca */}
+        {/* 8. Cerita & Testimoni Pembaca */}
         <Testimonials />
 
-        {/* 10. Formulir Pemesanan & Checkout */}
+        {/* 9. Formulir Pemesanan & Checkout */}
         <PricingCheckout />
 
-        {/* 11. Tanya Jawab (FAQ) */}
+        {/* 10. Tanya Jawab (FAQ) */}
         <FAQ />
       </main>
 

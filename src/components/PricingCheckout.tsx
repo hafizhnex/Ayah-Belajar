@@ -59,7 +59,7 @@ export const PricingCheckout: React.FC<PricingCheckoutProps> = ({ onSuccessOrder
       formData.fullName
     )}${formData.whatsapp ? `%0A- No. WhatsApp: ${encodeURIComponent(formData.whatsapp)}` : ''}${
       formData.childName ? `%0A- Nama Anak: ${encodeURIComponent(formData.childName)}` : ''
-    }%0A- Paket: Ebook 33+ Obrolan Ayah dan Anak + Bonus E-PDF Siap Cetak%0A- Harga Promo: Rp 49.000%0A%0AMohon bantuan info nomor rekening pembayaran dan pengiriman file eBook-nya ya. Terima kasih! 🙏`;
+    }%0A- Paket: Ebook 33+ Obrolan Ayah dan Anak%0A- Harga Promo: Rp 49.000%0A%0AMohon bantuan info nomor rekening pembayaran dan pengiriman file eBook-nya ya. Terima kasih! 🙏`;
 
     window.open(`https://wa.me/${EBOOK_META.whatsappAdmin}?text=${textMsg}`, '_blank');
   };
@@ -136,9 +136,9 @@ export const PricingCheckout: React.FC<PricingCheckoutProps> = ({ onSuccessOrder
                   <span className="text-lg leading-none">📖</span>
                   <span>Ebook Digital "33+ Obrolan Ayah dan Anak" (Full Color)</span>
                 </div>
-                <div className="flex items-start gap-3 text-xs sm:text-sm font-bold text-[#D97706]">
-                  <span className="text-lg leading-none">🎁</span>
-                  <span>Bonus E-PDF Siap Cetak (Bisa Dipajang di Rumah)</span>
+                <div className="flex items-start gap-3 text-xs sm:text-sm text-[#3D372E]">
+                  <CheckCircle2 className="w-4 h-4 text-[#15803D] shrink-0 mt-0.5" />
+                  <span>33+ Topik obrolan inspiratif & panduan respon Ayah</span>
                 </div>
                 <div className="flex items-start gap-3 text-xs sm:text-sm text-[#3D372E]">
                   <CheckCircle2 className="w-4 h-4 text-[#15803D] shrink-0 mt-0.5" />
@@ -190,7 +190,7 @@ export const PricingCheckout: React.FC<PricingCheckoutProps> = ({ onSuccessOrder
                   Beli via Lynk.id
                 </h3>
                 <p className="text-xs sm:text-sm text-[#615B50] mt-1">
-                  Pembayaran instan dengan konfirmasi otomatis. File eBook dan link bonus langsung dapat diunduh detik itu juga.
+                  Pembayaran instan dengan konfirmasi otomatis. File eBook langsung dapat diunduh detik itu juga.
                 </p>
               </div>
 

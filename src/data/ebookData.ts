@@ -10,7 +10,7 @@ export const EBOOK_META = {
   coverImageUrl: 'https://www.image2url.com/r2/default/images/1786979757087-23aa2817-bf7e-4ffc-af7a-d25015808655.png',
   isbn: '978-623-1234-56-7',
   totalPages: '33+ Obrolan Lengkap Full Color',
-  format: 'E-Book Digital & E-PDF Siap Cetak',
+  format: 'E-Book Digital Resolusi Tinggi (Full Color)',
   socialMedia: {
     instagram: '@elhafizhnasution',
     tiktok: '@elhafizhnasution',
@@ -443,17 +443,7 @@ export const CORE_PILLARS = [
   },
 ];
 
-export const BONUSES_DATA: BonusItem[] = [
-  {
-    id: 'epdf-siap-cetak',
-    title: 'BONUS E-PDF SIAP CETAK',
-    subtitle: 'Panduan Obrolan Harian Bersama Anak di Rumah',
-    value: 49000,
-    icon: 'BookOpenCheck',
-    badge: 'Bonus Spesial 🎁',
-    description: 'Bisa langsung dicetak dan digunakan sebagai panduan obrolan harian bersama anak di rumah. Tempel di meja belajar, ruang keluarga, atau jadikan aktivitas sebelum tidur.',
-  },
-];
+export const BONUSES_DATA: BonusItem[] = [];
 
 export const TESTIMONIALS_DATA: TestimonialItem[] = [
   {
@@ -513,10 +503,9 @@ export const PRICING_PLANS: PricingPlan[] = [
     isPopular: true,
     features: [
       '📖 Ebook "33+ Obrolan Ayah dan Anak" (Full Color Digital)',
-      '🎁 BONUS E-PDF SIAP CETAK (Bisa Ditempel di Meja Belajar & Ruang Keluarga)',
       '✅ 33+ Pertanyaan Sederhana Penuh Makna',
       '✅ Pembahasan 5 Topik Inti (Tauhid, Cinta Rasul, Adab, Emosi, Syukur & Empati)',
-      '✅ Format Universal (HP, Tablet, Laptop, & Siap Cetak Kapan Saja)',
+      '✅ Format Universal (HP, Tablet, Laptop, & Siap Baca Kapan Saja)',
       '✅ Akses Instan Selamanya (Lifetime Access)'
     ]
   }
@@ -533,7 +522,7 @@ export const FAQS_DATA = [
   },
   {
     q: 'Setelah bayar, bagaimana cara saya mendapatkan bukunya?',
-    a: 'Sangat cepat dan instan! Setelah konfirmasi pembayaran, link download file eBook beserta seluruh bonusnya akan langsung dikirimkan ke WhatsApp & Email Anda secara otomatis dalam hitungan menit.'
+    a: 'Sangat cepat dan instan! Setelah konfirmasi pembayaran, link download file eBook akan langsung dikirimkan ke WhatsApp & Email Anda secara otomatis dalam hitungan menit.'
   },
   {
     q: 'Apakah Ibu/Bunda juga bisa menggunakan buku ini?',
