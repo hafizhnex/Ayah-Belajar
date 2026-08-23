@@ -301,7 +301,7 @@ export const SampleReaderModal: React.FC<SampleReaderModalProps> = ({
             className="w-full sm:w-auto px-4 py-2 rounded-xl bg-[#264634] hover:bg-[#1A3123] text-white text-xs font-bold shadow transition-transform active:scale-95 cursor-pointer flex items-center justify-center gap-1.5"
           >
             <Download className="w-3.5 h-3.5 text-[#D97706]" />
-            <span>Miliki Versi Lengkap 80+ Halaman (Rp 49.000)</span>
+            <span>Miliki Versi Lengkap 33+ Obrolan (Rp 49.000)</span>
           </button>
 
         </div>
